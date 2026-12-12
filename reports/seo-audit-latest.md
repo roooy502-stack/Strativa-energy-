@@ -1,8 +1,8 @@
 # Strativa Energy SEO AEO GEO Audit
 
-- Generated: `2026-12-09T22:17:20.870987+00:00`
+- Generated: `2026-12-12T12:10:57.093716+00:00`
 - Pages checked: **7**
-- Errors and warnings: **11**
+- Errors and warnings: **10**
 - Improvement opportunities: **16**
 
 ## Page Summary
@@ -13,8 +13,8 @@
 | `approach.html` | 60 | 138 | 1 | 1 | 14 | BreadcrumbList, ProfessionalService | 0 | 10 |
 | `contact.html` | 60 | 112 | 1 | 1 | 13 | BreadcrumbList, ProfessionalService | 0 | 9 |
 | `engagement.html` | 35 | 143 | 1 | 1 | 14 | BreadcrumbList, ProfessionalService | 0 | 10 |
-| `index.html` | 53 | 141 | 1 | 7 | 17 | Organization, ProfessionalService | 0 | 9 |
-| `insights.html` | 65 | 194 | 1 | 6 | 13 | Article, BreadcrumbList | 0 | 9 |
+| `index.html` | 53 | 141 | 1 | 7 | 16 | Organization, ProfessionalService | 0 | 9 |
+| `insights.html` | 65 | 140 | 1 | 8 | 16 | Article, BreadcrumbList | 0 | 10 |
 | `services.html` | 55 | 158 | 1 | 1 | 14 | BreadcrumbList, ProfessionalService | 0 | 10 |
 
 ## Errors and Warnings
@@ -27,8 +27,7 @@
 - **ERROR** `broken_local_links` — `engagement.html`: Broken local links: /about, /services, /engagement, /approach, /contact, /contact, /about, /services, /engagement, /contact
 - **ERROR** `broken_local_links` — `index.html`: Broken local links: /about, /services, /engagement, /approach, /contact, /about, /services, /engagement, /contact
 - **WARNING** `title_length` — `insights.html`: Title length is 65 characters
-- **WARNING** `description_length` — `insights.html`: Meta description length is 194 characters
-- **ERROR** `broken_local_links` — `insights.html`: Broken local links: /about, /services, /engagement, /approach, /contact, /contact, /about, /services, /contact
+- **ERROR** `broken_local_links` — `insights.html`: Broken local links: /about, /services, /engagement, /approach, /contact, /contact, /contact, /about, /services, /contact
 - **ERROR** `broken_local_links` — `services.html`: Broken local links: /about, /services, /engagement, /approach, /contact, /contact, /about, /services, /engagement, /contact
 
 ## Improvement Opportunities

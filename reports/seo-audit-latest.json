@@ -1,7 +1,7 @@
 {
   "audit_version": "1.1.0",
   "site": "https://strativaenergy.com.au/",
-  "generated_at": "2026-12-09T22:17:20.870987+00:00",
+  "generated_at": "2026-12-12T12:10:57.093716+00:00",
   "pages_checked": 7,
   "pages": [
     {
@@ -187,7 +187,7 @@
       ],
       "images": 5,
       "images_missing_alt": [],
-      "internal_links": 17,
+      "internal_links": 16,
       "broken_local_links": [
         "/about",
         "/services",
@@ -199,7 +199,7 @@
         "/engagement",
         "/contact"
       ],
-      "word_count": 1061,
+      "word_count": 1060,
       "schema_types": [
         "Organization",
         "ProfessionalService"
@@ -218,23 +218,25 @@
       "path": "insights.html",
       "title": "Solar and BESS Project Development in Australia | Strativa Energy",
       "title_length": 65,
-      "description": "An owner-side checklist for international developers planning utility-scale solar and BESS projects in Australia, from market entry and land through approvals, grid connection and FID readiness.",
-      "description_length": 194,
+      "description": "Planning a solar or BESS project in Australia? Use this owner-side checklist to navigate land, approvals, grid connection and FID readiness.",
+      "description_length": 140,
       "canonical": "https://strativaenergy.com.au/insights.html",
       "h1": [
         "Solar and BESS project development in Australia: an owner-side checklist."
       ],
       "h2": [
+        "Australian renewable energy development insights.",
         "1. Establish the Australian market entry plan",
         "2. Test land, access and stakeholder conditions early",
         "3. Define the planning and environmental approvals pathway",
         "4. Build a credible grid connection plan",
         "5. Use due diligence to make the next decision",
-        "What should an owner-side development partner provide?"
+        "What should an owner-side development partner provide?",
+        "Australian solar project development: approvals from site screening to FID readiness"
       ],
       "images": 2,
       "images_missing_alt": [],
-      "internal_links": 13,
+      "internal_links": 16,
       "broken_local_links": [
         "/about",
         "/services",
@@ -242,11 +244,12 @@
         "/approach",
         "/contact",
         "/contact",
+        "/contact",
         "/about",
         "/services",
         "/contact"
       ],
-      "word_count": 659,
+      "word_count": 2874,
       "schema_types": [
         "Article",
         "BreadcrumbList"
@@ -369,16 +372,10 @@
       "message": "Title length is 65 characters"
     },
     {
-      "code": "description_length",
-      "page": "insights.html",
-      "severity": "warning",
-      "message": "Meta description length is 194 characters"
-    },
-    {
       "code": "broken_local_links",
       "page": "insights.html",
       "severity": "error",
-      "message": "Broken local links: /about, /services, /engagement, /approach, /contact, /contact, /about, /services, /contact"
+      "message": "Broken local links: /about, /services, /engagement, /approach, /contact, /contact, /contact, /about, /services, /contact"
     },
     {
       "code": "broken_local_links",

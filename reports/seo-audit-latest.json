@@ -1,8 +1,8 @@
 {
   "audit_version": "1.1.0",
   "site": "https://strativaenergy.com.au/",
-  "generated_at": "2026-12-12T12:10:57.093716+00:00",
-  "pages_checked": 7,
+  "generated_at": "2026-12-21T11:14:34.377525+00:00",
+  "pages_checked": 14,
   "pages": [
     {
       "path": "about.html",
@@ -20,20 +20,9 @@
       ],
       "images": 2,
       "images_missing_alt": [],
-      "internal_links": 14,
-      "broken_local_links": [
-        "/about",
-        "/services",
-        "/engagement",
-        "/approach",
-        "/contact",
-        "/contact",
-        "/about",
-        "/services",
-        "/engagement",
-        "/contact"
-      ],
-      "word_count": 187,
+      "internal_links": 15,
+      "broken_local_links": [],
+      "word_count": 189,
       "schema_types": [
         "BreadcrumbList",
         "ProfessionalService"
@@ -60,20 +49,9 @@
       ],
       "images": 2,
       "images_missing_alt": [],
-      "internal_links": 14,
-      "broken_local_links": [
-        "/about",
-        "/services",
-        "/engagement",
-        "/approach",
-        "/contact",
-        "/contact",
-        "/about",
-        "/services",
-        "/engagement",
-        "/contact"
-      ],
-      "word_count": 151,
+      "internal_links": 15,
+      "broken_local_links": [],
+      "word_count": 153,
       "schema_types": [
         "BreadcrumbList",
         "ProfessionalService"
@@ -100,19 +78,9 @@
       ],
       "images": 2,
       "images_missing_alt": [],
-      "internal_links": 13,
-      "broken_local_links": [
-        "/about",
-        "/services",
-        "/engagement",
-        "/approach",
-        "/contact",
-        "/about",
-        "/services",
-        "/engagement",
-        "/contact"
-      ],
-      "word_count": 144,
+      "internal_links": 14,
+      "broken_local_links": [],
+      "word_count": 146,
       "schema_types": [
         "BreadcrumbList",
         "ProfessionalService"
@@ -125,6 +93,38 @@
       "visible_question_headings": [
         "Considering an Australian solar or BESS opportunity?"
       ]
+    },
+    {
+      "path": "due-diligence.html",
+      "title": "Renewable Energy Due Diligence | Solar and BESS Australia",
+      "title_length": 57,
+      "description": "Independent due diligence for Australian solar and BESS projects: constraints, permits, tenure, connection exposure and go/no-go advice.",
+      "description_length": 136,
+      "canonical": "https://strativaenergy.com.au/due-diligence",
+      "h1": [
+        "Independent due diligence for Australian solar and BESS projects."
+      ],
+      "h2": [
+        "What this covers",
+        "How we work",
+        "Related services"
+      ],
+      "images": 2,
+      "images_missing_alt": [],
+      "internal_links": 21,
+      "broken_local_links": [],
+      "word_count": 434,
+      "schema_types": [
+        "BreadcrumbList",
+        "ProfessionalService",
+        "Service"
+      ],
+      "invalid_jsonld": [],
+      "has_open_graph": true,
+      "has_twitter_card": true,
+      "has_contact": true,
+      "has_company_identity": true,
+      "visible_question_headings": []
     },
     {
       "path": "engagement.html",
@@ -141,23 +141,44 @@
       ],
       "images": 2,
       "images_missing_alt": [],
-      "internal_links": 14,
-      "broken_local_links": [
-        "/about",
-        "/services",
-        "/engagement",
-        "/approach",
-        "/contact",
-        "/contact",
-        "/about",
-        "/services",
-        "/engagement",
-        "/contact"
-      ],
-      "word_count": 166,
+      "internal_links": 15,
+      "broken_local_links": [],
+      "word_count": 168,
       "schema_types": [
         "BreadcrumbList",
         "ProfessionalService"
+      ],
+      "invalid_jsonld": [],
+      "has_open_graph": true,
+      "has_twitter_card": true,
+      "has_contact": true,
+      "has_company_identity": true,
+      "visible_question_headings": []
+    },
+    {
+      "path": "grid-connection-approvals.html",
+      "title": "Grid & Connection Approvals | NEM Connection Support Australia",
+      "title_length": 62,
+      "description": "Support through the National Electricity Market connection pathway for Australian solar and BESS projects, from enquiry to commissioning.",
+      "description_length": 137,
+      "canonical": "https://strativaenergy.com.au/grid-connection-approvals",
+      "h1": [
+        "Grid connection approvals for Australian solar and BESS projects."
+      ],
+      "h2": [
+        "What this covers",
+        "How we work",
+        "Related services"
+      ],
+      "images": 2,
+      "images_missing_alt": [],
+      "internal_links": 21,
+      "broken_local_links": [],
+      "word_count": 518,
+      "schema_types": [
+        "BreadcrumbList",
+        "ProfessionalService",
+        "Service"
       ],
       "invalid_jsonld": [],
       "has_open_graph": true,
@@ -187,22 +208,13 @@
       ],
       "images": 5,
       "images_missing_alt": [],
-      "internal_links": 16,
-      "broken_local_links": [
-        "/about",
-        "/services",
-        "/engagement",
-        "/approach",
-        "/contact",
-        "/about",
-        "/services",
-        "/engagement",
-        "/contact"
-      ],
-      "word_count": 1060,
+      "internal_links": 21,
+      "broken_local_links": [],
+      "word_count": 1070,
       "schema_types": [
         "Organization",
-        "ProfessionalService"
+        "ProfessionalService",
+        "WebSite"
       ],
       "invalid_jsonld": [],
       "has_open_graph": true,
@@ -216,52 +228,133 @@
     },
     {
       "path": "insights.html",
-      "title": "Solar and BESS Project Development in Australia | Strativa Energy",
-      "title_length": 65,
-      "description": "Planning a solar or BESS project in Australia? Use this owner-side checklist to navigate land, approvals, grid connection and FID readiness.",
-      "description_length": 140,
-      "canonical": "https://strativaenergy.com.au/insights.html",
+      "title": "Insights | Australian Renewable Energy | Strativa Energy",
+      "title_length": 56,
+      "description": "Practical guides on Australian solar and BESS development: approvals, grid connection, market entry, due diligence and FID readiness.",
+      "description_length": 133,
+      "canonical": "https://strativaenergy.com.au/insights",
       "h1": [
-        "Solar and BESS project development in Australia: an owner-side checklist."
+        "Australian renewable energy development insights."
       ],
       "h2": [
-        "Australian renewable energy development insights.",
-        "1. Establish the Australian market entry plan",
-        "2. Test land, access and stakeholder conditions early",
-        "3. Define the planning and environmental approvals pathway",
-        "4. Build a credible grid connection plan",
-        "5. Use due diligence to make the next decision",
-        "What should an owner-side development partner provide?",
-        "Australian solar project development: approvals from site screening to FID readiness"
+        "Insights for Australian renewable energy development."
       ],
       "images": 2,
       "images_missing_alt": [],
       "internal_links": 16,
-      "broken_local_links": [
-        "/about",
-        "/services",
-        "/engagement",
-        "/approach",
-        "/contact",
-        "/contact",
-        "/contact",
-        "/about",
-        "/services",
-        "/contact"
-      ],
-      "word_count": 2874,
+      "broken_local_links": [],
+      "word_count": 125,
       "schema_types": [
-        "Article",
-        "BreadcrumbList"
+        "BreadcrumbList",
+        "CollectionPage",
+        "ProfessionalService"
       ],
       "invalid_jsonld": [],
       "has_open_graph": true,
       "has_twitter_card": true,
       "has_contact": true,
       "has_company_identity": true,
-      "visible_question_headings": [
-        "What should an owner-side development partner provide?"
-      ]
+      "visible_question_headings": []
+    },
+    {
+      "path": "land-stakeholder-liaison.html",
+      "title": "Land & Stakeholder Liaison | Renewable Projects Australia",
+      "title_length": 57,
+      "description": "Landowner outreach, leases, easements and community engagement support for utility-scale solar and BESS projects in Australia.",
+      "description_length": 126,
+      "canonical": "https://strativaenergy.com.au/land-stakeholder-liaison",
+      "h1": [
+        "Land access and stakeholder liaison for Australian renewable projects."
+      ],
+      "h2": [
+        "What this covers",
+        "How we work",
+        "Related services"
+      ],
+      "images": 2,
+      "images_missing_alt": [],
+      "internal_links": 21,
+      "broken_local_links": [],
+      "word_count": 473,
+      "schema_types": [
+        "BreadcrumbList",
+        "ProfessionalService",
+        "Service"
+      ],
+      "invalid_jsonld": [],
+      "has_open_graph": true,
+      "has_twitter_card": true,
+      "has_contact": true,
+      "has_company_identity": true,
+      "visible_question_headings": []
+    },
+    {
+      "path": "planning-environmental-approvals.html",
+      "title": "Planning & Environmental Approvals | Solar and BESS Australia",
+      "title_length": 61,
+      "description": "Owner-side support for planning, environmental and cultural heritage approvals for utility-scale solar and BESS projects in Australia.",
+      "description_length": 134,
+      "canonical": "https://strativaenergy.com.au/planning-environmental-approvals",
+      "h1": [
+        "Planning and environmental approvals for Australian solar and BESS projects."
+      ],
+      "h2": [
+        "What this covers",
+        "How we work",
+        "Related services"
+      ],
+      "images": 2,
+      "images_missing_alt": [],
+      "internal_links": 21,
+      "broken_local_links": [],
+      "word_count": 543,
+      "schema_types": [
+        "BreadcrumbList",
+        "ProfessionalService",
+        "Service"
+      ],
+      "invalid_jsonld": [],
+      "has_open_graph": true,
+      "has_twitter_card": true,
+      "has_contact": true,
+      "has_company_identity": true,
+      "visible_question_headings": []
+    },
+    {
+      "path": "privacy-policy.html",
+      "title": "Privacy Policy | Strativa Energy",
+      "title_length": 32,
+      "description": "How Strativa Energy collects, uses and protects personal information collected through its website.",
+      "description_length": 99,
+      "canonical": "https://strativaenergy.com.au/privacy-policy",
+      "h1": [
+        "Privacy policy."
+      ],
+      "h2": [
+        "Who we are",
+        "What we collect",
+        "How we use it",
+        "Analytics and cookies",
+        "Service providers and overseas disclosure",
+        "Security and retention",
+        "Access, correction and complaints",
+        "Changes to this policy"
+      ],
+      "images": 2,
+      "images_missing_alt": [],
+      "internal_links": 14,
+      "broken_local_links": [],
+      "word_count": 359,
+      "schema_types": [
+        "BreadcrumbList",
+        "ProfessionalService"
+      ],
+      "invalid_jsonld": [],
+      "has_open_graph": true,
+      "has_twitter_card": true,
+      "has_contact": true,
+      "has_company_identity": true,
+      "visible_question_headings": []
     },
     {
       "path": "services.html",
@@ -278,21 +371,75 @@
       ],
       "images": 2,
       "images_missing_alt": [],
-      "internal_links": 14,
-      "broken_local_links": [
-        "/about",
-        "/services",
-        "/engagement",
-        "/approach",
-        "/contact",
-        "/contact",
-        "/about",
-        "/services",
-        "/engagement",
-        "/contact"
-      ],
-      "word_count": 237,
+      "internal_links": 19,
+      "broken_local_links": [],
+      "word_count": 247,
       "schema_types": [
+        "BreadcrumbList",
+        "ProfessionalService"
+      ],
+      "invalid_jsonld": [],
+      "has_open_graph": true,
+      "has_twitter_card": true,
+      "has_contact": true,
+      "has_company_identity": true,
+      "visible_question_headings": []
+    },
+    {
+      "path": "solar-bess-project-development-australia.html",
+      "title": "Solar and BESS Development in Australia: Owner-Side Checklist",
+      "title_length": 61,
+      "description": "An owner-side checklist for international developers planning utility-scale solar and BESS projects in Australia.",
+      "description_length": 113,
+      "canonical": "https://strativaenergy.com.au/solar-bess-project-development-australia",
+      "h1": [
+        "Solar and BESS project development in Australia: an owner-side checklist."
+      ],
+      "h2": [
+        "1. Establish the Australian market entry plan",
+        "2. Test land, access and stakeholder conditions early",
+        "3. Define the planning and environmental approvals pathway",
+        "4. Build a credible grid connection plan",
+        "5. Use due diligence to make the next decision",
+        "What should an owner-side development partner provide?"
+      ],
+      "images": 2,
+      "images_missing_alt": [],
+      "internal_links": 21,
+      "broken_local_links": [],
+      "word_count": 667,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "ProfessionalService"
+      ],
+      "invalid_jsonld": [],
+      "has_open_graph": true,
+      "has_twitter_card": true,
+      "has_contact": true,
+      "has_company_identity": true,
+      "visible_question_headings": [
+        "What should an owner-side development partner provide?"
+      ]
+    },
+    {
+      "path": "solar-project-approvals-fid-readiness-australia.html",
+      "title": "Australian Solar Project Approvals to FID Readiness | Guide",
+      "title_length": 59,
+      "description": "A seven-step guide to Australian solar project approvals, environmental and cultural heritage work, community engagement, grid connection and FID readiness.",
+      "description_length": 156,
+      "canonical": "https://strativaenergy.com.au/solar-project-approvals-fid-readiness-australia",
+      "h1": [
+        "Australian solar project development: approvals from site screening to FID readiness"
+      ],
+      "h2": [],
+      "images": 2,
+      "images_missing_alt": [],
+      "internal_links": 21,
+      "broken_local_links": [],
+      "word_count": 2222,
+      "schema_types": [
+        "Article",
         "BreadcrumbList",
         "ProfessionalService"
       ],
@@ -312,15 +459,50 @@
     "exists": true,
     "urls": [
       "https://strativaenergy.com.au/",
-      "https://strativaenergy.com.au/about.html",
-      "https://strativaenergy.com.au/services.html",
-      "https://strativaenergy.com.au/insights.html",
-      "https://strativaenergy.com.au/approach.html",
-      "https://strativaenergy.com.au/engagement.html",
-      "https://strativaenergy.com.au/contact.html"
+      "https://strativaenergy.com.au/about",
+      "https://strativaenergy.com.au/services",
+      "https://strativaenergy.com.au/planning-environmental-approvals",
+      "https://strativaenergy.com.au/grid-connection-approvals",
+      "https://strativaenergy.com.au/land-stakeholder-liaison",
+      "https://strativaenergy.com.au/due-diligence",
+      "https://strativaenergy.com.au/insights",
+      "https://strativaenergy.com.au/solar-bess-project-development-australia",
+      "https://strativaenergy.com.au/solar-project-approvals-fid-readiness-australia",
+      "https://strativaenergy.com.au/approach",
+      "https://strativaenergy.com.au/engagement",
+      "https://strativaenergy.com.au/contact",
+      "https://strativaenergy.com.au/privacy-policy"
     ],
-    "pages_missing": [],
-    "stale_urls": []
+    "pages_missing": [
+      "https://strativaenergy.com.au/about.html",
+      "https://strativaenergy.com.au/approach.html",
+      "https://strativaenergy.com.au/contact.html",
+      "https://strativaenergy.com.au/due-diligence.html",
+      "https://strativaenergy.com.au/engagement.html",
+      "https://strativaenergy.com.au/grid-connection-approvals.html",
+      "https://strativaenergy.com.au/insights.html",
+      "https://strativaenergy.com.au/land-stakeholder-liaison.html",
+      "https://strativaenergy.com.au/planning-environmental-approvals.html",
+      "https://strativaenergy.com.au/privacy-policy.html",
+      "https://strativaenergy.com.au/services.html",
+      "https://strativaenergy.com.au/solar-bess-project-development-australia.html",
+      "https://strativaenergy.com.au/solar-project-approvals-fid-readiness-australia.html"
+    ],
+    "stale_urls": [
+      "https://strativaenergy.com.au/about",
+      "https://strativaenergy.com.au/services",
+      "https://strativaenergy.com.au/planning-environmental-approvals",
+      "https://strativaenergy.com.au/grid-connection-approvals",
+      "https://strativaenergy.com.au/land-stakeholder-liaison",
+      "https://strativaenergy.com.au/due-diligence",
+      "https://strativaenergy.com.au/insights",
+      "https://strativaenergy.com.au/solar-bess-project-development-australia",
+      "https://strativaenergy.com.au/solar-project-approvals-fid-readiness-australia",
+      "https://strativaenergy.com.au/approach",
+      "https://strativaenergy.com.au/engagement",
+      "https://strativaenergy.com.au/contact",
+      "https://strativaenergy.com.au/privacy-policy"
+    ]
   },
   "errors": [
     {
@@ -336,59 +518,113 @@
       "message": "Meta description length is 166 characters"
     },
     {
-      "code": "broken_local_links",
-      "page": "about.html",
-      "severity": "error",
-      "message": "Broken local links: /about, /services, /engagement, /approach, /contact, /contact, /about, /services, /engagement, /contact"
-    },
-    {
-      "code": "broken_local_links",
-      "page": "approach.html",
-      "severity": "error",
-      "message": "Broken local links: /about, /services, /engagement, /approach, /contact, /contact, /about, /services, /engagement, /contact"
-    },
-    {
-      "code": "broken_local_links",
-      "page": "contact.html",
-      "severity": "error",
-      "message": "Broken local links: /about, /services, /engagement, /approach, /contact, /about, /services, /engagement, /contact"
-    },
-    {
-      "code": "broken_local_links",
-      "page": "engagement.html",
-      "severity": "error",
-      "message": "Broken local links: /about, /services, /engagement, /approach, /contact, /contact, /about, /services, /engagement, /contact"
-    },
-    {
-      "code": "broken_local_links",
-      "page": "index.html",
-      "severity": "error",
-      "message": "Broken local links: /about, /services, /engagement, /approach, /contact, /about, /services, /engagement, /contact"
+      "code": "title_length",
+      "page": "grid-connection-approvals.html",
+      "severity": "warning",
+      "message": "Title length is 62 characters"
     },
     {
       "code": "title_length",
-      "page": "insights.html",
+      "page": "planning-environmental-approvals.html",
       "severity": "warning",
-      "message": "Title length is 65 characters"
+      "message": "Title length is 61 characters"
     },
     {
-      "code": "broken_local_links",
-      "page": "insights.html",
-      "severity": "error",
-      "message": "Broken local links: /about, /services, /engagement, /approach, /contact, /contact, /contact, /about, /services, /contact"
+      "code": "title_length",
+      "page": "solar-bess-project-development-australia.html",
+      "severity": "warning",
+      "message": "Title length is 61 characters"
     },
     {
-      "code": "broken_local_links",
-      "page": "services.html",
-      "severity": "error",
-      "message": "Broken local links: /about, /services, /engagement, /approach, /contact, /contact, /about, /services, /engagement, /contact"
+      "code": "page_missing_from_sitemap",
+      "page": "sitemap.xml",
+      "severity": "warning",
+      "message": "Content page is missing from sitemap: https://strativaenergy.com.au/about.html"
+    },
+    {
+      "code": "page_missing_from_sitemap",
+      "page": "sitemap.xml",
+      "severity": "warning",
+      "message": "Content page is missing from sitemap: https://strativaenergy.com.au/approach.html"
+    },
+    {
+      "code": "page_missing_from_sitemap",
+      "page": "sitemap.xml",
+      "severity": "warning",
+      "message": "Content page is missing from sitemap: https://strativaenergy.com.au/contact.html"
+    },
+    {
+      "code": "page_missing_from_sitemap",
+      "page": "sitemap.xml",
+      "severity": "warning",
+      "message": "Content page is missing from sitemap: https://strativaenergy.com.au/due-diligence.html"
+    },
+    {
+      "code": "page_missing_from_sitemap",
+      "page": "sitemap.xml",
+      "severity": "warning",
+      "message": "Content page is missing from sitemap: https://strativaenergy.com.au/engagement.html"
+    },
+    {
+      "code": "page_missing_from_sitemap",
+      "page": "sitemap.xml",
+      "severity": "warning",
+      "message": "Content page is missing from sitemap: https://strativaenergy.com.au/grid-connection-approvals.html"
+    },
+    {
+      "code": "page_missing_from_sitemap",
+      "page": "sitemap.xml",
+      "severity": "warning",
+      "message": "Content page is missing from sitemap: https://strativaenergy.com.au/insights.html"
+    },
+    {
+      "code": "page_missing_from_sitemap",
+      "page": "sitemap.xml",
+      "severity": "warning",
+      "message": "Content page is missing from sitemap: https://strativaenergy.com.au/land-stakeholder-liaison.html"
+    },
+    {
+      "code": "page_missing_from_sitemap",
+      "page": "sitemap.xml",
+      "severity": "warning",
+      "message": "Content page is missing from sitemap: https://strativaenergy.com.au/planning-environmental-approvals.html"
+    },
+    {
+      "code": "page_missing_from_sitemap",
+      "page": "sitemap.xml",
+      "severity": "warning",
+      "message": "Content page is missing from sitemap: https://strativaenergy.com.au/privacy-policy.html"
+    },
+    {
+      "code": "page_missing_from_sitemap",
+      "page": "sitemap.xml",
+      "severity": "warning",
+      "message": "Content page is missing from sitemap: https://strativaenergy.com.au/services.html"
+    },
+    {
+      "code": "page_missing_from_sitemap",
+      "page": "sitemap.xml",
+      "severity": "warning",
+      "message": "Content page is missing from sitemap: https://strativaenergy.com.au/solar-bess-project-development-australia.html"
+    },
+    {
+      "code": "page_missing_from_sitemap",
+      "page": "sitemap.xml",
+      "severity": "warning",
+      "message": "Content page is missing from sitemap: https://strativaenergy.com.au/solar-project-approvals-fid-readiness-australia.html"
+    },
+    {
+      "code": "stale_sitemap_url",
+      "page": "sitemap.xml",
+      "severity": "warning",
+      "message": "Sitemap contains non-published URLs: https://strativaenergy.com.au/about, https://strativaenergy.com.au/services, https://strativaenergy.com.au/planning-environmental-approvals, https://strativaenergy.com.au/grid-connection-approvals, https://strativaenergy.com.au/land-stakeholder-liaison, https://strativaenergy.com.au/due-diligence, https://strativaenergy.com.au/insights, https://strativaenergy.com.au/solar-bess-project-development-australia, https://strativaenergy.com.au/solar-project-approvals-fid-readiness-australia, https://strativaenergy.com.au/approach, https://strativaenergy.com.au/engagement, https://strativaenergy.com.au/contact, https://strativaenergy.com.au/privacy-policy"
     }
   ],
   "improvement_opportunities": [
     {
       "code": "thin_content",
       "page": "about.html",
-      "message": "Visible text is approximately 187 words; review whether more useful detail is needed"
+      "message": "Visible text is approximately 189 words; review whether more useful detail is needed"
     },
     {
       "code": "organization_schema",
@@ -403,7 +639,7 @@
     {
       "code": "thin_content",
       "page": "approach.html",
-      "message": "Visible text is approximately 151 words; review whether more useful detail is needed"
+      "message": "Visible text is approximately 153 words; review whether more useful detail is needed"
     },
     {
       "code": "organization_schema",
@@ -418,7 +654,7 @@
     {
       "code": "thin_content",
       "page": "contact.html",
-      "message": "Visible text is approximately 144 words; review whether more useful detail is needed"
+      "message": "Visible text is approximately 146 words; review whether more useful detail is needed"
     },
     {
       "code": "organization_schema",
@@ -426,9 +662,19 @@
       "message": "Review Organization schema"
     },
     {
+      "code": "organization_schema",
+      "page": "due-diligence.html",
+      "message": "Review Organization schema"
+    },
+    {
+      "code": "aeo_questions",
+      "page": "due-diligence.html",
+      "message": "Review opportunities for direct, visible answer blocks; do not publish FAQ automatically"
+    },
+    {
       "code": "thin_content",
       "page": "engagement.html",
-      "message": "Visible text is approximately 166 words; review whether more useful detail is needed"
+      "message": "Visible text is approximately 168 words; review whether more useful detail is needed"
     },
     {
       "code": "organization_schema",
@@ -442,18 +688,63 @@
     },
     {
       "code": "organization_schema",
+      "page": "grid-connection-approvals.html",
+      "message": "Review Organization schema"
+    },
+    {
+      "code": "aeo_questions",
+      "page": "grid-connection-approvals.html",
+      "message": "Review opportunities for direct, visible answer blocks; do not publish FAQ automatically"
+    },
+    {
+      "code": "thin_content",
+      "page": "insights.html",
+      "message": "Visible text is approximately 125 words; review whether more useful detail is needed"
+    },
+    {
+      "code": "organization_schema",
       "page": "insights.html",
       "message": "Review Organization schema"
     },
     {
-      "code": "service_business_schema",
+      "code": "aeo_questions",
       "page": "insights.html",
-      "message": "Review ProfessionalService or LocalBusiness schema where appropriate"
+      "message": "Review opportunities for direct, visible answer blocks; do not publish FAQ automatically"
+    },
+    {
+      "code": "organization_schema",
+      "page": "land-stakeholder-liaison.html",
+      "message": "Review Organization schema"
+    },
+    {
+      "code": "aeo_questions",
+      "page": "land-stakeholder-liaison.html",
+      "message": "Review opportunities for direct, visible answer blocks; do not publish FAQ automatically"
+    },
+    {
+      "code": "organization_schema",
+      "page": "planning-environmental-approvals.html",
+      "message": "Review Organization schema"
+    },
+    {
+      "code": "aeo_questions",
+      "page": "planning-environmental-approvals.html",
+      "message": "Review opportunities for direct, visible answer blocks; do not publish FAQ automatically"
+    },
+    {
+      "code": "organization_schema",
+      "page": "privacy-policy.html",
+      "message": "Review Organization schema"
+    },
+    {
+      "code": "aeo_questions",
+      "page": "privacy-policy.html",
+      "message": "Review opportunities for direct, visible answer blocks; do not publish FAQ automatically"
     },
     {
       "code": "thin_content",
       "page": "services.html",
-      "message": "Visible text is approximately 237 words; review whether more useful detail is needed"
+      "message": "Visible text is approximately 247 words; review whether more useful detail is needed"
     },
     {
       "code": "organization_schema",
@@ -463,6 +754,26 @@
     {
       "code": "aeo_questions",
       "page": "services.html",
+      "message": "Review opportunities for direct, visible answer blocks; do not publish FAQ automatically"
+    },
+    {
+      "code": "organization_schema",
+      "page": "solar-bess-project-development-australia.html",
+      "message": "Review Organization schema"
+    },
+    {
+      "code": "missing_h2",
+      "page": "solar-project-approvals-fid-readiness-australia.html",
+      "message": "Add clear H2 sections if the page has multiple topics"
+    },
+    {
+      "code": "organization_schema",
+      "page": "solar-project-approvals-fid-readiness-australia.html",
+      "message": "Review Organization schema"
+    },
+    {
+      "code": "aeo_questions",
+      "page": "solar-project-approvals-fid-readiness-australia.html",
       "message": "Review opportunities for direct, visible answer blocks; do not publish FAQ automatically"
     }
   ],

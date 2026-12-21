@@ -1,17 +1,60 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://strativaenergy.com.au/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://strativaenergy.com.au/about</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://strativaenergy.com.au/services</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://strativaenergy.com.au/planning-environmental-approvals</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://strativaenergy.com.au/grid-connection-approvals</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://strativaenergy.com.au/land-stakeholder-liaison</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://strativaenergy.com.au/due-diligence</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://strativaenergy.com.au/insights</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://strativaenergy.com.au/solar-bess-project-development-australia</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://strativaenergy.com.au/solar-project-approvals-fid-readiness-australia</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://strativaenergy.com.au/approach</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://strativaenergy.com.au/engagement</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://strativaenergy.com.au/contact</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://strativaenergy.com.au/privacy-policy</loc><lastmod>2026-12-21</lastmod></url>
+
+  <url>
+    <loc>https://strativaenergy.com.au/about.html</loc>
+  </url>
+
+  <url>
+    <loc>https://strativaenergy.com.au/approach.html</loc>
+  </url>
+
+  <url>
+    <loc>https://strativaenergy.com.au/contact.html</loc>
+  </url>
+
+  <url>
+    <loc>https://strativaenergy.com.au/due-diligence.html</loc>
+  </url>
+
+  <url>
+    <loc>https://strativaenergy.com.au/engagement.html</loc>
+  </url>
+
+  <url>
+    <loc>https://strativaenergy.com.au/grid-connection-approvals.html</loc>
+  </url>
+
+  <url>
+    <loc>https://strativaenergy.com.au/</loc>
+  </url>
+
+  <url>
+    <loc>https://strativaenergy.com.au/insights.html</loc>
+  </url>
+
+  <url>
+    <loc>https://strativaenergy.com.au/land-stakeholder-liaison.html</loc>
+  </url>
+
+  <url>
+    <loc>https://strativaenergy.com.au/planning-environmental-approvals.html</loc>
+  </url>
+
+  <url>
+    <loc>https://strativaenergy.com.au/privacy-policy.html</loc>
+  </url>
+
+  <url>
+    <loc>https://strativaenergy.com.au/services.html</loc>
+  </url>
+
+  <url>
+    <loc>https://strativaenergy.com.au/solar-bess-project-development-australia.html</loc>
+  </url>
+
+  <url>
+    <loc>https://strativaenergy.com.au/solar-project-approvals-fid-readiness-australia.html</loc>
+  </url>
+
 </urlset>

@@ -186,6 +186,8 @@ def audit(repo_root: Path, targets: dict) -> dict:
             local_links += 1
             target, fragment = ref
             target_path = repo_root / target
+            if not target_path.exists() and (repo_root / (str(target).rstrip("/") + ".html")).exists():
+                target_path = repo_root / (str(target).rstrip("/") + ".html")
             if not target_path.exists():
                 local_missing.append(link.get("href", ""))
             elif fragment and target_path.suffix.lower() == ".html":

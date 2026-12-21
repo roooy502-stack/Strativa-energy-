@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://strativaenergy.com.au/sitemap.xml

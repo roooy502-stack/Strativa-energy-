@@ -579,5 +579,5 @@ menu.addEventListener('click',syncMenu);
 links.addEventListener('click',e=>{if(e.target.closest('a')){links.classList.remove('open');syncMenu()}});
 </script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","spa":2}' crossorigin="anonymous"></script>
-</body>
+<script>document.querySelectorAll('form.contact-form').forEach(function(f){f.addEventListener('submit',function(){if(typeof gtag==='function'){gtag('event','generate_lead',{method:'contact_form',project_type:(f.querySelector('[name=project_type]')||{}).value||'',project_stage:(f.querySelector('[name=project_stage]')||{}).value||'',transport_type:'beacon'});}});});</script></body>
 </html>
